@@ -1,0 +1,161 @@
+Week,Date,Field,Sample_ID,platemeter_reading,900_cm2_drymass,dominant_forage_stage
+1,4/16/2026,Horse,1,6.6,2.634,initial veg growth
+,4/16/2026,Horse,2,12.5,5.418,initial veg growth
+,4/16/2026,Horse,3,11,6.922,initial veg growth
+,4/16/2026,Horse,4,9.1,4.427,initial veg growth
+,4/16/2026,Horse,5,12.8,14.726,initial veg growth
+,4/16/2026,Horse,6,9.4,7.244,initial veg growth
+,4/16/2026,Horse,7,13.9,9.302,initial veg growth
+,4/16/2026,Horse,8,18.1,16.248,initial veg growth
+,4/16/2026,Horse,9,10.4,8.421,initial veg growth
+,4/16/2026,Horse,10,7.3,5.895,initial veg growth
+,4/16/2026,Upper Triangle,1,13.5,11.555,initial veg growth
+,4/16/2026,Upper Triangle,2,16.6,14.261,initial veg growth
+,4/16/2026,Upper Triangle,3,13.1,9.955,initial veg growth
+,4/16/2026,Upper Triangle,4,9.7,6.584,initial veg growth
+,4/16/2026,Upper Triangle,5,11,9.212,initial veg growth
+,4/16/2026,Upper Triangle,6,8.9,11.582,initial veg growth
+,4/16/2026,Upper Triangle,7,17.7,21.044,initial veg growth
+,4/16/2026,Upper Triangle,8,7.5,4.816,initial veg growth
+,4/16/2026,Upper Triangle,9,21.2,29.428,initial veg growth
+,4/16/2026,Upper Triangle,10,13.7,11.386,initial veg growth
+2,4/22/2026,Horse,1,11.4,13.872,initial veg growth
+,4/22/2026,Horse,2,16.1,12.995,initial veg growth
+,4/22/2026,Horse,3,8.9,9.087,initial veg growth
+,4/22/2026,Horse,4,7.9,5.545,initial veg growth
+,4/22/2026,Horse,5,21.7,29.601,initial veg growth
+,4/22/2026,Horse,6,9.3,9.121,initial veg growth
+,4/22/2026,Horse,7,17.8,25.193,initial veg growth
+,4/22/2026,Horse,8,16.2,21.305,initial veg growth
+,4/22/2026,Horse,9,12.6,16.217,initial veg growth
+,4/22/2026,Horse,10,11.3,23.847,initial veg growth
+,4/22/2026,Upper Triangle,1,13.7,16.225,initial veg growth
+,4/22/2026,Upper Triangle,2,10.8,15.226,initial veg growth
+,4/22/2026,Upper Triangle,3,12.3,12.518,initial veg growth
+,4/22/2026,Upper Triangle,4,14.7,14.39,initial veg growth
+,4/22/2026,Upper Triangle,5,16.6,26.177,initial veg growth
+,4/22/2026,Upper Triangle,6,13.8,15.387,initial veg growth
+,4/22/2026,Upper Triangle,7,20,21.263,initial veg growth
+,4/22/2026,Upper Triangle,8,12.6,11.699,initial veg growth
+,4/22/2026,Upper Triangle,9,12.2,13.007,initial veg growth
+,4/22/2026,Upper Triangle,10,13.4,18.553,initial veg growth
+3,1-May,Horse,1,11.5,7.114,initial veg growth
+,1-May,Horse,2,16.8,22.165,initial veg growth
+,1-May,Horse,3,24,31.203,initial veg growth
+,1-May,Horse,4,22,20.127,initial veg growth
+,1-May,Horse,5,19.3,21.277,initial veg growth
+,1-May,Horse,6,17.8,13.322,initial veg growth
+,1-May,Horse,7,21.3,24.839,initial veg growth
+,1-May,Horse,8,12.6,14.56,initial veg growth
+,1-May,Horse,9,17.3,11.806,initial veg growth
+,1-May,Horse,10,19.6,13.495,initial veg growth
+,1-May,Upper Triangle,1,11.4,15.662,initial veg growth
+,1-May,Upper Triangle,2,20.5,15.288,initial veg growth
+,1-May,Upper Triangle,3,15.2,15.299,initial veg growth
+,1-May,Upper Triangle,4,14.3,14.406,initial veg growth
+,1-May,Upper Triangle,5,11,4.855,initial veg growth
+,1-May,Upper Triangle,6,17,11.422,initial veg growth
+,1-May,Upper Triangle,7,16.2,15.133,initial veg growth
+,1-May,Upper Triangle,8,21.3,17.699,initial veg growth
+,1-May,Upper Triangle,9,16,22.126,initial veg growth
+,1-May,Upper Triangle,10,12.8,15.421,initial veg growth
+4,6-May,Horse,1,26.5,21.178,initial veg growth
+,6-May,Horse,2,17,23.916,initial veg growth
+,6-May,Horse,3,22.6,20.146,initial veg growth
+,6-May,Horse,4,16.6,19.705,initial veg growth
+,6-May,Horse,5,18.9,13.526,initial veg growth
+,6-May,Horse,6,14.9,12.906,initial veg growth
+,6-May,Horse,7,16.7,16.029,initial veg growth
+,6-May,Horse,8,24.7,22.849,initial veg growth
+,6-May,Horse,9,24.1,20.048,initial veg growth
+,6-May,Horse,10,18,22.883,initial veg growth
+,6-May,Upper Triangle,1,20.4,23.456,initial veg growth
+,6-May,Upper Triangle,2,18.8,16.374,initial veg growth
+,6-May,Upper Triangle,3,19.5,18.501,initial veg growth
+,6-May,Upper Triangle,4,8.7,6.303,initial veg growth
+,6-May,Upper Triangle,5,26.9,16.11,initial veg growth
+,6-May,Upper Triangle,6,27.3,no measurement,initial veg growth
+,6-May,Upper Triangle,7,16.3,14.568,initial veg growth
+,6-May,Upper Triangle,8,16.1,12.95,initial veg growth
+,6-May,Upper Triangle,9,17.4,20.069,initial veg growth
+,6-May,Upper Triangle,10,15.5,14.877,initial veg growth
+5,15-May,Horse,1,30.4,16.87,
+,15-May,Horse,2,38.7,22.184,
+,15-May,Horse,3,23.3,11.65,
+,15-May,Horse,4,36.3,21.3,
+,15-May,Horse,5,29.4,13.372,
+,15-May,Horse,6,49.9,29.695,
+,15-May,Horse,7,29.5,20.55,
+,15-May,Horse,8,30.1,25.262,
+,15-May,Horse,9,29.2,17.6702,
+,15-May,Horse,10,37.3,28.145,
+,15-May,Upper Triangle,1,31.1,19.613,
+,15-May,Upper Triangle,2,33.3,15.61,
+,15-May,Upper Triangle,3,21.8,17.61,
+,15-May,Upper Triangle,4,17.3,11.71,
+,15-May,Upper Triangle,8,21.9,11.33,
+,15-May,Upper Triangle,6,22.8,13.771,
+,15-May,Upper Triangle,7,28.3,13.064,
+,15-May,Upper Triangle,5,23.1,18.116,
+,15-May,Upper Triangle,9,12.8,19.517,
+,15-May,Upper Triangle,10,22.4,19.184,
+,21-May,Horse,1,failed to record,,
+,21-May,Horse,2,34.1,24.989,
+,21-May,Horse,3,33.6,13.065,
+,21-May,Horse,4,49.8,,
+,21-May,Horse,5,30.6,15.028,
+,21-May,Horse,6,30.7,33.507,
+,21-May,Horse,7,38.2,40.128,
+,21-May,Horse,8,20.7,15.266,
+,21-May,Horse,9,24.9,19.991,
+,21-May,Horse,10,28.1,53.446,
+,22-May,Upper Triangle,1,39.2,20.051,
+,22-May,Upper Triangle,2,23.1,23.367,
+,22-May,Upper Triangle,3,35.8,20.938,
+,22-May,Upper Triangle,4,39.8,41.175,
+,22-May,Upper Triangle,5,25.2,20.034,
+,22-May,Upper Triangle,6,42.6,34.249,
+,22-May,Upper Triangle,7,26.2,13.743,
+,22-May,Upper Triangle,8,34,31.129,
+,22-May,Upper Triangle,9,28.1,21.396,
+,22-May,Upper Triangle,10,26.6,23.563,
+,28-May,Horse,1,20.7,,
+,28-May,Horse,2,35.7,26.767,
+,28-May,Horse,3,44.2,43.545,
+,28-May,Horse,4,40.6,34.002,
+,28-May,Horse,5,38.4,38.274,
+,28-May,Horse,6,31.3,22.546,
+,28-May,Horse,7,21.4,17.186,
+,28-May,Horse,8,32.7,21.987,
+,28-May,Horse,9,37.4,43.178,
+,28-May,Horse,10,44.9,23.155,
+,,Upper Triangle,1,,19.571,
+,,Upper Triangle,2,where did this data go!,11.912,
+,,Upper Triangle,3,,19.534,
+,,Upper Triangle,4,,17.166,
+,,Upper Triangle,5,,26.749,
+,,Upper Triangle,6,,21.664,
+,,Upper Triangle,7,,28.95,
+,,Upper Triangle,8,,21.561,
+,,Upper Triangle,9,,29.296,
+,,Upper Triangle,10,,23.581,
+,3-Jun,Horse,1,44.5,26.852,
+,,,2,26.7,22.396,
+,,,3,23.5,23.33,
+,,,4,39.5,24.641,
+,,,5,46.7,32.015,
+,,,6,40.6,28.551,
+,,,7,34.8,35.708,
+,,,8,27.6,23.302,
+,,,9,28.3,34.249,
+,,,10,40.8,34.596,
+,3-Jun,Upper Triangle,1,39,27.898,
+,,,2,33.6,23.828,
+,,,3,26.5,19.373,
+,,,4,31.5,21.036,
+,,,5,45.3,41.755,
+,,,6,20.8,18.335,
+,,,7,25,22.089,
+,,,8,22.4,16.864,
+,,,9,43.5,33.872,
+,,,10,33.6,29.373,

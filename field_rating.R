@@ -314,7 +314,7 @@ field_rating <- field_rating %>%
     legume_rating = case_when(
       avg_legume <= 5 | avg_legume>50 ~ 1,
       avg_legume > 5 & avg_legume<10 | avg_legume>40 ~ 2,
-      avg_legume > 11 & avg_legume<20~3,
+      avg_legume > 11 & avg_legume<=20~3,
       avg_legume > 20.1 & avg_legume<30~4,
       avg_legume > 31 & avg_legume<40~5,
             TRUE ~ NA_real_
@@ -401,12 +401,26 @@ field_rating <- field_rating %>%
       TRUE ~ compaction_rating  
     )
   )
-     
+
+
+
+#Final score out of 35 possible points
+field_rating<-field_rating%>%
+  mutate(
+    sum_score = dominant_score+live_rating+bare_rating+legume_rating+regrowth_rating+erosion_rating+compaction_rating)
+
 #writing out
-write_xlsx(field_rating, "field_rating.xlsx")
+#write_xlsx(field_rating, "field_rating.xlsx")
 
-      
+fields_scores<-field_rating%>%
+  select(Field_2025, sum_score)
 
+fields_scores<-fields_scores%>%
+  rename(
+    UNIT_NAME=Field_2025
+  )
+
+write.csv(fields_scores, "fields_scores.csv")
 
 
 
